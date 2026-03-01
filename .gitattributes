@@ -1,0 +1,9 @@
+# すべてのテキストファイルをLFで統一（Windows環境でのCRLF混入を防止）
+* text=auto eol=lf
+
+# バイナリファイル（将来的に画像等を扱う場合）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
